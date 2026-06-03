@@ -1,0 +1,24 @@
+# Flutter
+sales_movil/.dart_tool/
+sales_movil/build/
+sales_movil/.metadata
+sales_movil/.flutter-plugins
+sales_movil/.flutter-plugins-dependencies
+
+# Gradle / Java / Android
+**/.gradle/
+**/build/
+.gradle/
+
+# IDE
+.idea/
+*.iml
+
+# Local
+local.properties
+*.log
+hs_err_pid*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
